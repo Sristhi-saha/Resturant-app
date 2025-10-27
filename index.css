@@ -1,0 +1,248 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body, html{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+.navbar{
+    margin-top: 0;
+    height: 60px;
+}
+.input{
+    position: relative;
+} 
+.logo h1{
+    color:#c69d17;
+}
+
+.input input{
+    position: relative;
+    padding-right: 20px;
+    padding-left: 20px;
+    border: 2px solid #c69d17;
+    outline: none;
+}
+.navbarSupportedContent ul li a{
+    color:#c69d17;
+}
+
+.input i{
+    position: absolute;
+    top: 46%;
+    right: 30px;
+    transform: translateY(-50%);
+    color: #000;
+}
+
+#navbarSupportedContent ul li a{
+    color: aliceblue;
+    transition: all 0.2s ease;
+}
+
+.carousel-item {
+    margin-top: 0px;
+    height: 600px;
+    min-height: 300px;
+}
+.carousel-item img{
+   height: 600px;
+    object-fit: cover;
+}
+#navbarSupportedContent ul li a:hover{
+   color:rgb(210, 210, 157)
+}
+#navbarSupportedContent ul li a{
+    color:#c69d17;
+
+}
+.carousel-caption{
+    bottom: 120px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.carousel-caption h5{
+    font-size: 55px;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.carousel-caption p{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.carousel-caption button{
+    background-color: rgb(164, 164, 57);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.carousel-caption button a{
+    text-decoration: none;
+}
+
+.col{
+    border: none !important;
+}
+.dish{
+    border-radius: 10px;
+    transition: transform 0.2s ease-in;
+}
+.dish img{
+    border-radius: 10px;
+    height: 200px;
+    object-fit: cover;
+    width: 100%
+    
+}
+#footer-sidebar{
+    background: #2c3e50;
+    padding-top: 10px ;
+    color:#fff
+}
+#footer-sidebar:before{
+    background-color:#c69d17;
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    margin: 20px auto;/*top-buttom left-right*/
+}
+.footer-widget h4{
+    color:#c69d17;
+    font-weight: 800;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    letter-spacing: 1px;
+}
+.footer-widget i:hover{
+    color:#9f9575
+}
+
+.footer-widget .others {
+    padding-left: 0;
+}
+.footer-widget .others li{
+    color:#fff;
+    padding-bottom: 10px;
+}
+.services{
+    padding-left: 0;
+}
+.services li{
+    color:#fff;
+    display: inline-block;
+    padding-right: 10px;
+}
+#social-icons{
+    padding-left: 0;
+}
+ul li{
+    padding-left: 0;
+    display: inline-block;
+    padding-right: 10px;
+    color:#c69d17
+}
+.dish:hover{
+    transform: scale(1.055);
+}
+
+.best-seller-caption:before{
+    background-color:#6d936b;
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    margin: 20px auto;/*top-buttom left-right*/
+}
+
+.best-seller-caption{
+    padding: 0px 25px;
+    letter-spacing: 5px;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.best-seller-description{
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    text-align: center;
+    word-wrap: break-word;
+    overflow-wrap: wrap;
+    white-space: normal;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+
+}
+.dish{
+    margin-left: 20px;
+}
+
+@media (max-width:1068px){
+    .input i{
+        right: 10px;
+    }
+    .input input{
+        padding-left: 10px;
+        width: 200px;
+    }
+    #navbarSupportedContent ul li a{
+        color: #fff;
+    }
+    .input{
+    position: relative;
+    }
+    .carousel-item {
+        height:400px ;
+    }
+    .input input{
+        width: 150px;
+    }
+
+.input input{
+    position: relative;
+    padding-right: 20px;
+    padding-left: 30px;
+    border: none;
+    outline: none;
+
+}
+.input i{
+    position: absolute;
+    top: 46%;
+    left: 10px;
+    right: 460px;
+    transform: translateY(-50%);
+    color: #000;
+}
+
+.navbar{
+    line-height: 20px;
+}
+
+}
+@media (max-width:800px) {
+    .carousel-caption h5{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+}
+
+@media (max-width:700px) {
+    .dish{
+       justify-content: center;
+       align-items: center;
+    }
+}
+
+
